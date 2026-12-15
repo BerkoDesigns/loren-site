@@ -1,5 +1,7 @@
+/* Loren Berkovics website, site script. Version 1.1 */
 /* ---------- Settings Mo can change ---------- */
 const SITE = {
+  version: "1.1",
   name: "Loren Berkovics, LCSW",
   title: "Licensed Clinical Social Worker & Trauma Therapist",
   /* Paste the Web app address from Google Apps Script here (see README).
